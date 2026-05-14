@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RionaStudio | Riona Pereira Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Riona<span>Studio</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#planner">Planner</a></li>
+        <li><a href="#showcase">Showcase</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">01 - About Me</p>
+        <h1>Riona Pereira</h1>
+        <h2>Web Development Intern | BSc IT Student at Sophia College for Women</h2>
+        <p class="typing-line">I build as a <span id="typingText"></span><span class="cursor">|</span></p>
+
+        <p class="intro">
+          Welcome to RionaStudio — a portfolio that represents my work, skills, and passion for frontend development. 
+          I enjoy transforming ideas into responsive and engaging web experiences with a focus on simplicity, usability, and modern design.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="social-row">
+  <a href="https://github.com/rionapereira" target="_blank" aria-label="GitHub">GitHub</a>
+  
+  <a href="https://www.linkedin.com/in/riona-pereira-b16611323" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+  
+  <a href="mailto:rionapereira17@gmail.com" aria-label="Email">Email</a>
+</div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="profile-card glass">
+          <img class="profile-photo" src="riona.jpg.jpg" alt="Riona Pereira" />
+          <h3>Riona Pereira</h3>
+          <p>Creative code. Clean design. Built with HTML, CSS, and JavaScript.</p>
+
+          <div class="metric-grid">
+            <div><strong>10+</strong><span>Skills</span></div>
+            <div><strong>2</strong><span>Projects</span></div>
+            <div><strong>3</strong><span>Mini Apps</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 - Skills</p>
+        <h2>Skills I Work With</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal" data-level="95"><span>HTML</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="92"><span>CSS</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="88"><span>JavaScript</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="94"><span>Responsive Web Design</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="78"><span>API Integration</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="80"><span>DOM Manipulation</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="85"><span>Git & GitHub</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="90"><span>UI/UX Design</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="80"><span>LocalStorage</span><div class="bar"><i></i></div></article>
+        <article class="skill-card reveal" data-level="95"><span>Flexbox & CSS Grid</span><div class="bar"><i></i></div></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+  <div class="section-heading reveal">
+    <p class="eyebrow">03 - Projects</p>
+    <h2>Projects I Have Built</h2>
+  </div>
+
+  <div class="projects-grid">
+    <article class="project-card reveal">
+      <div class="project-top pastel"></div>
+      <h3>Pastel Planner</h3>
+      <p>A pastel-themed login and to-do web app with LocalStorage persistence, task states, and dark mode.</p>
+      <div class="chips">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>LocalStorage</span>
+      </div>
+      <div class="card-actions">
+        <a href="https://github.com/rionapereira/gentle-focus-planner" target="_blank" class="mini-btn">GitHub</a>
+        <a href="#" class="mini-btn">Demo</a>
+      </div>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="project-top tech"></div>
+      <h3>CodeQuest</h3>
+      <p>A blue-black web development quiz app with API integration, score tracking, and interactive feedback.</p>
+      <div class="chips">
+        <span>API</span><span>DOM</span><span>Quiz UI</span><span>JavaScript</span>
+      </div>
+      <div class="card-actions">
+        <a href="https://github.com/rionapereira/CodeQuest-Quiz" target="_blank" class="mini-btn">GitHub</a>
+        <a href="#" class="mini-btn">Demo</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+    <section class="section planner-section" id="planner">
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 - Productivity</p>
+        <h2>Student Planner</h2>
+      </div>
+
+      <div class="planner glass reveal">
+        <form id="taskForm" class="task-form">
+          <input type="text" id="taskInput" placeholder="Add a study task, reminder, or project step..." />
+          <button class="btn primary" type="submit">Add Task</button>
+        </form>
+
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="showcase">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 - Showcase</p>
+        <h2>More Builds And Experiments</h2>
+      </div>
+
+      <div class="showcase-controls reveal">
+        <input type="search" id="productSearch" placeholder="Search showcase items..." />
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="template">Templates</option>
+          <option value="tool">Tools</option>
+          <option value="kit">UI Kits</option>
+        </select>
+        <select id="sortSelect">
+          <option value="name">Sort: Alphabetical</option>
+          <option value="rating">Sort: Rating</option>
+          <option value="price">Sort: Price</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">06 - Contact</p>
+        <h2>Let's Build Something Clean And Creative</h2>
+      </div>
+
+      <form class="contact-form glass reveal" id="contactForm" novalidate>
+        <label>
+          Name
+          <input type="text" id="name" placeholder="Your name" />
+          <small class="error"></small>
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" placeholder="your.email@example.com" />
+          <small class="error"></small>
+        </label>
+
+        <label>
+          Message
+          <textarea id="message" rows="5" placeholder="Tell me about your idea..."></textarea>
+          <small class="error"></small>
+        </label>
+
+        <button class="btn primary" type="submit">Send Message</button>
+        <p id="formStatus" class="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">Riona<span>Studio</span></a>
+    <p>Portfolio project designed and coded by Riona Pereira.</p>
+    <div class="social-row">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="rionapereira17@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
